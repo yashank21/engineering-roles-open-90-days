@@ -1,0 +1,25 @@
+group,name,roles,median_days_open,pct_open_180_plus_days
+country,United States,1158,141,24
+country,United Kingdom,90,134,11
+kind of role,Full-stack and frontend,107,162,30
+kind of role,Security,111,152,30
+kind of role,Platform and infrastructure,305,147,21
+kind of role,Mobile,26,141,23
+kind of role,Backend and systems,145,140,30
+kind of role,AI and machine learning,223,134,19
+kind of role,Data,80,126,22
+seniority,Principal and above,59,155,37
+seniority,Staff,280,146,22
+seniority,Lead or manager,17,135,24
+seniority,Senior,423,147,25
+seniority,Mid-level or not stated,469,134,20
+city,Austin (US),18,159,33
+city,New York (US),234,154,27
+city,Chicago (US),16,148,25
+city,San Francisco (US),420,147,26
+city,Seattle (US),158,144,22
+city,Los Angeles (US),16,142,12
+city,Boston (US),29,140,21
+city,London (UK),57,134,9
+city,Cambridge (UK),9,134,0
+city,Denver (US),14,130,21
